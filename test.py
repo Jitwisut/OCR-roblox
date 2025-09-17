@@ -15,7 +15,7 @@ PREVIEW_SIZE = (960, 540)
 LANG = "eng"   # ถ้าเป็นภาษาไทย -> "tha" หรือ "eng+tha"
 PSM  = 6       # 6 = block of text, 7 = single line, 11 = sparse text
 MIN_CONF = 70  # ความมั่นใจขั้นต่ำ
-TARGETS = ["Jurassic"]  # คำที่ต้องการจับ
+TARGETS = ["Jurassic","Unicorn"]  # คำที่ต้องการจับ
 BEEP_COOLDOWN_S = 0.7
 # ---------------------------------------
 
